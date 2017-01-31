@@ -65,7 +65,7 @@ NPM_AUTH_TOKEN=dsfdsf678sdf78678768dsfsduihsd8798897989
 
 To allow your CI to access to the npm registry if you should already have an `.npmrc` file already in the root of your project / repository, if not as mentioned above we recommend doing this.
 
-Then as a pre build step before any `npm install` / package installs run the following to inject the authentication url. 
+Then as a pre build step before any `npm install` / package installs run the following to inject the authentication url into your `.npmrc` file. 
 
 ```
 echo "$NPM_REGISTRY_LOGIN_URL:_authToken=$NPM_AUTH_TOKEN" >> .npmrc
