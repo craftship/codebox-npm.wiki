@@ -1,5 +1,6 @@
-#Documentation
-
+<p align="center">
+  <img src="https://s3-eu-west-1.amazonaws.com/learn.craftship.io/yith_logo.png" height="200"/>
+</p>
 
 ## Overview
 Yith is a serverless npm registry to allow companies that wish to keep their intellectual property. It allows sharing of npm modules within a company but additionally allows access to all of the modules on public npm. One other major difference is that it replaces `npm login` authentication to be via github / github enterprise.  Users are always required to be authenticated when using yith as their npm registry.
