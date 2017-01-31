@@ -1,4 +1,4 @@
-### What resource in AWS are created when I deploy yith?
+### What resources in AWS are created when I deploy yith?
 A high level architecture diagram of what is created can be found below:
 ![Yith Architecture Diagram](https://craftship.io/images/blog_yith_diagram.png)
 
