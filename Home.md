@@ -18,7 +18,7 @@ The quickest way to deploy your own npm registry from you local machine is to fo
 #### Steps
 * `serverless install --url https://github.com/craftship/yith/tree/0.7.0 --name my-npm-registry` - pick whichever name you prefer for your registry
 * `cd my-npm-registry`
-* `npm install`
+* `npm install` ir `yarn`
 * Setup your environment variables:
 ```
 export YITH_REGION="eu-west-1" # Set the AWS region you wish your registry to be deployed to
