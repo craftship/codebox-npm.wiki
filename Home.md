@@ -46,7 +46,7 @@ registry=https://ab1cd3ef4.execute-api.eu-west-1.amazonaws.com/prod/registry
 If a user is doing any `npm` operation for the first time in the repository then they will need to `npm login`.
 
 ## Admins & Publishing
-`npm publish` works as it normally does via the npm CLI.  By default all users have read only access.  If you wish to allow publish rights then you need to set `YITH_ADMINS` to a comma separated list of GitHub usernames suche as `jonsharratt, kadikraman`.
+`npm publish` works as it normally does via the npm CLI.  By default all users have read only access.  If you wish to allow publish rights then you need to set the `YITH_ADMINS` environment variable to a comma separated list of GitHub usernames suche as `jonsharratt, kadikraman`.
 
 ## Setup with your CI
 
