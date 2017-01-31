@@ -72,4 +72,4 @@ echo "$NPM_REGISTRY_LOGIN_URL:_authToken=$NPM_AUTH_TOKEN" >> .npmrc
 ```
 
 **Note:**
-You can then reuse this build step for all of your projects / repositories using the yith private npm registry.
+You can then reuse this build step for all of your projects / repositories using your private npm registry.
