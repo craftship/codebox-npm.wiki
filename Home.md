@@ -33,10 +33,10 @@ export YITH_GITHUB_SECRET="secret" # The secret for your GitHub application
 * `npm set registry <url>` - `<url>` being the base url shown in the terminal after deployment completes, such as:
 `https://abcd12345.execute-api.eu-west-1.amazonaws.com/dev/registry/`
 
-## Using it in your Projects / Repositories
-The easiest way to ensure developers are using the correct private repositories per project is to setup a `.npmrc` file.  This contains default settings that npm will pick up on and will ensure the registry is set per project.
+## Using it in your Repositories
+The easiest way to ensure developers are using the correct private registry url is to setup a `.npmrc` file.  This contains default settings that npm will pick up on and will ensure the registry is set per repository.
 
-This is especially great for repositories you wish developers to publish and keep private.  Here is an example `.npmrc` file:
+This is especially great for repositories you wish developers to allow publishing and keep private.  Here is an example `.npmrc` file:
 
 
 ```
