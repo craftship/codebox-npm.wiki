@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://s3-eu-west-1.amazonaws.com/learn.craftship.io/yith_logo.png" height="200"/>
+  <img src="https://s3-eu-west-1.amazonaws.com/learn.craftship.io/yith_logo.png" height="150"/>
 </p>
 
 ## Overview
