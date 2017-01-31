@@ -57,7 +57,7 @@ You then need to get the generated token and login url (note the login url is no
 //ab12cd34ef5.execute-api.eu-west-1.amazonaws.com/prod/:_authToken=dsfdsf678sdf78678768dsfsduihsd8798897989
 ```
 
-In your CI tool you can then set the following environment variables using the example above:
+In your CI tool you can then set the following environment variables (e.g. using the example above):
 ```
 NPM_REGISTRY_LOGIN_URL=//ab12cd34ef5.execute-api.eu-west-1.amazonaws.com/prod/
 NPM_AUTH_TOKEN=dsfdsf678sdf78678768dsfsduihsd8798897989
