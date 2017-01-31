@@ -49,9 +49,27 @@ If a user is doing any `npm` operation for the first time in the repository then
 `npm publish` works as it normally does via the npm CLI.  By default all users have read only access.  If you wish to allow publish rights then you need to set the `YITH_ADMINS` environment variable to a comma separated list of GitHub usernames suche as `jonsharratt, kadikraman`.
 
 ## Setup with your CI
+We recommend creating a GitHub user that can represent your team as a service account.  Once created you can then use that account to `npm login` to the private registry.
 
-### CircleCI
-TBC
+You then need to get the generated token and login url (note the login url is not the same as the registry url).  Do this by running `cat ~/.npmrc`.  As an example you should see an entry that looks like the following:
 
-### Jenkins
-TBC
+```
+//ab12cd34ef5.execute-api.eu-west-1.amazonaws.com/prod/:_authToken=dsfdsf678sdf78678768dsfsduihsd8798897989
+```
+
+In your CI tool you can then set the following environment variables using the example above:
+```
+NPM_REGISTRY_LOGIN_URL=//ab12cd34ef5.execute-api.eu-west-1.amazonaws.com/prod/
+NPM_AUTH_TOKEN=dsfdsf678sdf78678768dsfsduihsd8798897989
+```
+
+To allow your CI to access to the npm registry if you should already have an `.npmrc` file already in the root of your project / repository, if not as mentioned above we recommend doing this.
+
+Then as a pre build step before any `npm install` / package installs run the following to inject the authentication url. 
+
+```
+echo "$NPM_REGISTRY_LOGIN_URL:_authToken=$NPM_AUTH_TOKEN" >> .npmrc
+```
+
+**Note:**
+You can then reuse this build step for all of your projects / repositories using the private registry.
