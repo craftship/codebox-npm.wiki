@@ -12,7 +12,7 @@ The quickest way to deploy your own npm registry from you local machine is to fo
 
 ### Prerequisites
 * A GitHub / GitHub Enterprise application is registered (e.g. [for GitHub](https://github.com/settings/developers)), you will need the `Client ID` and `Secret`.
-* You have `AWS` environment credentials setup with enough access to deploy Serverless resources on your local machine, you can follow the standard guide from Amazon [here](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html)
+* You have `AWS` environment credentials setup with enough access to deploy Serverless resources on your local machine, you can follow the standard guide from Amazon [here](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html).
 * Latest version of Serverless installed globally (`npm install serverless -g` or `yarn global add serverless`).
 
 #### Steps
