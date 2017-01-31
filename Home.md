@@ -9,6 +9,7 @@ It is currently compatible with the latest version of the npm cli.
 ## Deploying Locally
 
 
+## Setup with your CI
 
 ### CircleCI
 TBC
