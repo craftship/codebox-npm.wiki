@@ -1,6 +1,6 @@
-### What resources in AWS are created when I deploy yith?
+### What resources in AWS are created when I deploy codebox?
 A high level architecture diagram of what is created can be found below:
-![Yith Architecture Diagram](https://craftship.io/images/blog_yith_diagram.png)
+![Codebox Architecture Diagram](https://craftship.io/images/blog_yith_diagram.png)
 
 ### Why can't I `npm install` I get a `401 Unauthorized` error?
 Once you are using the private registry you are required to **always** be authenticated with npm.  This ensures not just anyone can request private packages that are not to be shared with the outside world.
